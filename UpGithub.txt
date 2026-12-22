@@ -1,0 +1,20 @@
+How to upload code in github
+===========Web===========
+1. Access: github.com
+2. Choose: "New repository"
+3. Create name project
+4.Choose "Create repository"
+===========Local===========
+1. R.click at file -> Choose "Open Git Bash here" to open terminal window
+2. Comment:   	git init
+3. Make link: 	git remote add origin https://github.com/thanhnh93/SmartHomeByVoice.git
+4. Check link:	git remote -v
+5. Add file:  	git add .
+6. Add Comment: git commit -m "note here"
+7. Push code: 	git push origin master
+===========Update code===========
+only step 1,5,6,7
+1. R.click at file -> Choose "Open Git Bash here" to open terminal window
+5. Add file:  	git add .
+6. Add Comment: git commit -m "add new file"
+7. Push code: 	git push origin master
